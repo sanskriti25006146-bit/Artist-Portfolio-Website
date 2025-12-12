@@ -1,0 +1,255 @@
+
+body {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                      url("Artist-Profiles-web-design-socials2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.659);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+}
+
+main {
+    text-align: center;
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+    color: white;
+    text-shadow: 1px 1px 4px black;
+    size: 20;
+    font-family:cursive;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    font-family: cursive;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-family: cursive;
+}
+
+button {
+    padding: 10px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: cursive;
+}
+
+button:hover {
+    background: #6f6f6f;
+}
+
+.login-box {
+    max-width: 400px;
+    margin: auto;
+    background: rgba(94, 88, 88, 0.493);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+    font-family: cursive;
+}
+
+.error {
+    color: red;
+    font-weight: 600;
+    margin-top: 5px;
+    display: block;
+}
+
+.gallery-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.caption {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.switch-link {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.switch-link:hover {
+    text-decoration: underline;
+}
+
+/* LOGIN PAGE STYLE */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                      url("Artist-Profiles-web-design-socials2.jpg");
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(3px);
+}
+
+/* Login Box */
+.login-container {
+    width: 350px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.2);
+    backdrop-filter: blur(6px);
+    color: white;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.7);
+}
+
+/* Login Button */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #222;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-container button:hover {
+    background: #444;
+}
+
+/* Signup / Login links under button */
+.login-container p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.login-container a {
+    color: #ffd700;
+    text-decoration: none;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}
+
+/* Feedback page styling - glass effect */
+.login-container {
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.2);
+    backdrop-filter: blur(6px);
+    color: white;
+}
+
+/* Feedback display cards */
+.feedback-box {
+    background: rgba(255,255,255,0.25);
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 10px rgba(255,255,255,0.2);
+    color: white;
+}
+
+.feedback-box h3 {
+    margin-bottom: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.feedback-box p {
+    font-size: 16px;
+}
+
+

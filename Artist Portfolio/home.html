@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Artist Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        // When clicking Gallery → if not logged in → go to login page
+        function checkGalleryAccess(event) {
+            let loggedIn = localStorage.getItem("loggedIn");
+            if (loggedIn !== "true") {
+                event.preventDefault();
+                alert("Please login to view the gallery");
+                window.location.href = "login.html";
+            }
+        }
+    </script>
+</head>
+
+<body class="home-page">
+
+    <header>
+        <h1>Artist Portfolio</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="about.html">About</a></li>
+
+            <!-- Gallery protected -->
+            <li><a href="gallery.html" onclick="checkGalleryAccess(event)">Gallery</a></li>
+
+            <!-- Sign up -->
+            <li><a href="signup.html">Sign Up</a></li>
+
+            <!-- Optional login link (if you want visible, remove style="display:none") -->
+            <li><a href="login.html" style="display:none;">Login</a></li>
+
+            <li><a href="Feedback.html" target="_blank">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1><marquee direction="right"> Welcome</marquee></h1>
+
+        <p>
+            <h2>Welcome to the artistic space of Ms. Jolly Anderson, a visual creator who believes that every color has a meaning and every artwork has a story. Her portfolio is a collection of paintings, illustrations, and creative experiments that reflect her thoughts, inspirations, and emotions. This website is a glimpse into her journey as she continues to grow, learn, and explore new artistic expressions.</h2>
+        </p>
+
+        <p>
+            <h2>Feel free to explore the gallery, learn more about her creative process, and connect for collaborations or commissions. This portfolio is not only a display of her artworks but also a space where creativity meets passion. Jolly hopes that every visitor finds something here that inspires them, comforts them, or simply makes them smile.</h2>
+        </p>
+
+    </main>
+
+</body>
+</html>
